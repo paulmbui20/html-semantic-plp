@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn the fundamentals of HTML5, accessibility, and SEO with a beginner-friendly example page.">
+  <meta name="keywords" content="HTML5, Accessibility, SEO, Web Development, Semantic HTML">
+  <meta name="author" content="Your Name">
+  <title>HTML5 Accessibility & SEO Basics</title>
+</head>
+
+<body>
+  <!-- Header: This Includes the site title and navigation landmark -->
+  <header>
+    <h1>HTML5 Accessibility & SEO Basics</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#accessibility">Accessibility</a></li>
+        <li><a href="#seo">SEO Fundamentals</a></li>
+        <li><a href="#conclusion">Conclusion</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main: The primary content area of the page -->
+  <main id="main-content">
+    
+    <!-- Introduction Section -->
+    <section id="introduction" aria-labelledby="intro-heading">
+      <h2 id="intro-heading">Introduction to HTML5 Semantics</h2>
+      <p>
+        HTML5 introduces semantic elements that give meaning to web content. Using proper structure helps
+        both users and search engines understand the purpose of each part of a webpage. Elements like
+        <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, and <code>&lt;footer&gt;</code> replace generic
+        containers with meaningful tags.
+      </p>
+    </section>
+
+    <!-- Accessibility Section -->
+    <section id="accessibility" aria-labelledby="accessibility-heading">
+      <h2 id="accessibility-heading">Building for Accessibility</h2>
+      <p>
+        Accessibility ensures that people of all abilities can use and navigate your website. Use clear headings,
+        alternative text for images, and ARIA labels where needed. Properly ordered content and descriptive links
+        help users who rely on screen readers.
+      </p>
+
+      <article aria-labelledby="screenreaders">
+        <h3 id="screenreaders">Supporting Screen Readers</h3>
+        <p>
+          Screen readers rely on HTML landmarks and heading structure to navigate pages efficiently. Always use headings
+          in logical order and avoid skipping levels (e.g., jumping from <code>&lt;h1&gt;</code> to <code>&lt;h4&gt;</code>).
+        </p>
+      </article>
+    </section>
+
+    <!-- SEO Section -->
+    <section id="seo" aria-labelledby="seo-heading">
+      <h2 id="seo-heading">SEO Fundamentals</h2>
+      <p>
+        Search Engine Optimization (SEO) helps your website appear in search results. Good SEO starts with clean HTML
+        structure and meaningful content. Use descriptive headings, relevant keywords, and a concise meta description.
+      </p>
+
+      <article aria-labelledby="keywords">
+        <h3 id="keywords">Using Keywords Effectively</h3>
+        <p>
+          Integrate keywords naturally within your headings and body text. Avoid keyword stuffing and focus on readability.
+          Search engines prioritize well-written, valuable content that answers user queries.
+        </p>
+      </article>
+    </section>
+
+    <!-- Conclusion Section -->
+    <section id="conclusion" aria-labelledby="conclusion-heading">
+      <h2 id="conclusion-heading">Conclusion</h2>
+      <p>
+        Combining semantic HTML, accessibility best practices, and SEO techniques results in a website that is
+        both user-friendly and search-engine friendly
+      </p>
+    </section>
+  </main>
+
+  <!-- Footer: Includes contact and attribution -->
+  <footer>
+    <p>&copy; 2025 Your Name. All rights reserved.</p>
+    <address>
+      Contact: <a href="mailto:paulmbui20@gmail.com">   paulmbui20@gmail.com</a>
+    </address>
+  </footer>
+</body>
+</html>
